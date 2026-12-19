@@ -8,6 +8,8 @@ Free tools to see what AI answers say about a business, and what to fix.
 /plugin install aeo-audit --marketplace goals-ac/aeo-skills
 ```
 
+**[awesome-aeo-de](https://github.com/goals-ac/awesome-aeo-de)**: a curated list of AEO and GEO resources in German: guides, talks, studies, official docs, tools and the legal basics.
+
 The [knowledge base](https://github.com/goals-ac/aeo-skills/tree/main/knowledge) has the method, a one-hour checklist and playbooks you can use without the skill.
 
 [goals.ac](https://goals.ac) does the work after the audit: it writes researched articles for your WordPress site, a person approves each one, and it checks every week whether AI answers name you.
